@@ -20,7 +20,7 @@ Multi-agent pipelines, AI scoring engines, and production ETL — each documente
 - 🤖 **Architecting intelligent systems** — true multi-agent orchestration (memory, tools, structured output)
 - 📊 **AI economics** — I model token/API/multi-agent costs and rank use cases build / defer / drop
 - 🚀 **Deployment & scale** — rate-limiting, retries, dedup, error capture, platform-agnostic
-- 🌐 **Shipped products** — [JobiQueue](https://jobiqueue.com) (live AI SaaS), RevOps Autopilot (GCP + Terraform), PR-Pilot (on-device Gemini Nano)
+- 🌐 **Shipped products** — [JobiQueue](https://jobiqueue.com) (live AI SaaS), RevOps Autopilot (GCP + Terraform), PR-Pilot (on-device Gemini Nano), LangMeet.AI (real-time multilingual video)
 
 ---
 
